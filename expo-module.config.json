@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["AlivcPlayerRnModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.alivcplayerrn.AlivcPlayerRnModule"]
+  }
+}

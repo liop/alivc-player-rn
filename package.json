@@ -1,0 +1,41 @@
+{
+  "name": "alivc-player-rn",
+  "version": "0.7.9",
+  "description": "阿里云播放器 React Native 模块",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "files": [
+    "build",
+    "android",
+    "ios",
+    "expo-module.config.json",
+    "app.plugin.js"
+  ],
+  "scripts": {
+    "build": "expo-module build",
+    "clean": "expo-module clean",
+    "prepare": "expo-module prepare"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "alivc",
+    "player",
+    "video"
+  ],
+  "author": "",
+  "license": "MIT",
+  "peerDependencies": {
+    "expo": "~55.0.0",
+    "react": "19.2.0",
+    "react-native": "0.83.2"
+  },
+
+  "devDependencies": {
+    "@types/react": "~19.0.0",
+    "@types/react-native": "~0.73.0",
+    "expo-module-scripts": "^55.0.0",
+    "typescript": "^5.3.3"
+  }
+
+}

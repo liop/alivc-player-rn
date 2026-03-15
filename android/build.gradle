@@ -1,0 +1,34 @@
+import groovy.json.JsonSlurper
+
+def packageJson = new File(projectDir, '../package.json')
+def parsedJson = new JsonSlurper().parseText(packageJson.text)
+def pkgVersion = parsedJson.version
+
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'expo.modules.alivcplayerrn'
+version = pkgVersion
+
+android {
+  namespace "expo.modules.alivcplayerrn"
+  defaultConfig {
+    versionCode 1
+    versionName pkgVersion
+  }
+  lintOptions {
+    abortOnError false
+  }
+}
+
+repositories {
+  maven {
+    url "https://maven.aliyun.com/repository/releases"
+  }
+}
+
+dependencies {
+  implementation 'com.aliyun.sdk.android:AliyunPlayer:7.12.0-full'
+}

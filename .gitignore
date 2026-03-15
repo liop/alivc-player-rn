@@ -1,0 +1,15 @@
+# build
+build/
+
+# IDEs and editors
+.idea
+.vscode
+*.swp
+*.iml
+
+# Node
+node_modules/
+.npm/
+
+# macOS
+.DS_Store
